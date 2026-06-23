@@ -1,16 +1,15 @@
-## Hi there 👋
+# Dogukan Karademir
 
-<!--
-**mido-codes/mido-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack developer focused on Java backends and Angular frontends, currently exploring practical applications of AI — RAG systems, embeddings, and LLM integration.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend** — Java · Kotlin · Spring Boot · Spring AI · PostgreSQL
+
+**Frontend** — Angular · TypeScript
+
+**Infrastructure** — Docker · Kubernetes · GitLab CI/CD
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/dogukan-karademir)
