@@ -9,7 +9,3 @@ Fullstack developer focused on Java backends and Angular frontends, currently ex
 **Frontend** — Angular · TypeScript
 
 **Infrastructure** — Docker · Kubernetes · GitLab CI/CD
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/dogukan-karademir)
